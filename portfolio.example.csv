@@ -1,0 +1,6 @@
+ticker,shares,target_weight
+VTI,120,0.40
+VXUS,150,0.20
+BND,200,0.20
+AAPL,40,0.10
+MSFT,25,0.10
